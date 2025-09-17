@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>US1 - Bug Tracker Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Виконав Бельдяга Назар ІП-31</h2>
+<h2>US1</h2>
+<div class="login-window">
+    <div class="title">BUG TRACKER</div>
+    <div class="subtitle">powered by QA Start Up</div>
+
+    <div class="form-group">
+        <label for="username">User Name:</label>
+        <input
+                type="text"
+                id="username"
+                value="TestAdmin"
+                maxlength="10">
+    </div>
+
+    <div class="form-group">
+        <label for="password">Password:</label>
+        <input
+                type="password"
+                id="password"
+                value="Password1@"
+                maxlength="10">
+    </div>
+
+    <div class="checkbox">
+        <input type="checkbox" id="keepSignedIn" title="Check to remember the account">
+        <label for="keepSignedIn">Keep me signed in</label>
+    </div>
+
+    <div class="buttons">
+        <button class="btn" id="loginBtn" title="Click to Login">Login</button>
+        <button class="btn" id="cancelBtn" title="Click to Cancel">Cancel</button>
+    </div>
+
+    <div class="logo" title="QA Start Up branding">
+        QA.<br>
+        <small>START UP</small>
+    </div>
+</div>
+
+<h2>US4</h2>
+<div class="login-window">
+    <div class="form-group">
+        <label for="createUsername">*User Name:</label>
+        <input
+                type="text"
+                id="createUsername"
+                maxlength="20"
+                title="User Name must be defined with the following rules:&#10;- the first character must be a letter&#10;- it can contain letters, numbers, underscore, hyphen&#10;- the length is between 12 to 20">
+    </div>
+
+    <div class="form-group">
+        <label for="createPassword">*Password:</label>
+        <input
+                type="password"
+                id="createPassword"
+                maxlength="20"
+                title="Password must be defined with the following rules:&#10;- password length must be at least 12 characters&#10;- password must contain number, at least one lower case letter&#10;- at least one upper case letter and at least one special character&#10;- allowed special characters: !@#$%^&+=">
+    </div>
+
+    <div class="form-group">
+        <label for="confirmPassword">*Confirm Password:</label>
+        <input
+                type="password"
+                id="confirmPassword"
+                maxlength="20"
+                title="Re-enter your password to confirm">
+    </div>
+
+    <div class="buttons">
+        <button class="btn" id="signUpBtn" title="Click to Sign Up">Зареєструватись</button>
+        <button class="btn" id="cancelCreateBtn" title="Click to Cancel">Відмінити</button>
+    </div>
+</div>
+
+<h2>US7</h2>
+<div class="login-window">
+    <div class="title">ЕКСПОРТ ЗВІТІВ</div>
+    <div class="subtitle">powered by QA Start Up</div>
+
+    <div class="form-group">
+        <label for="reportCount">Кількість звітів для експорту:</label>
+        <select id="reportCount">
+            <option value="0">0 звітів</option>
+            <option value="1">1 звіт</option>
+            <option value="multiple">Декілька звітів</option>
+        </select>
+    </div>
+
+    <div class="buttons">
+        <button class="btn" id="exportBtn" title="Click to Export Report">Експорт звіту</button>
+        <button class="btn" id="cancelExportBtn" title="Click to Cancel">Відмінити</button>
+    </div>
+
+    <div class="logo" title="QA Start Up branding">
+        QA.<br>
+        <small>START UP</small>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
